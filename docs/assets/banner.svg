@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="FlashBoot — Qt 6 USB 启动盘制作工具">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040B1E"/><stop offset="0.55" stop-color="#071A3D"/><stop offset="1" stop-color="#04222E"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DF9FF"/><stop offset="0.55" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <ellipse cx="980" cy="120" rx="420" ry="260" fill="url(#glow)" filter="url(#soft)"/>
+  <ellipse cx="180" cy="500" rx="380" ry="220" fill="#1D4ED8" opacity="0.28" filter="url(#soft)"/>
+  <g stroke="#38BDF8" stroke-opacity="0.14"><path d="M0 430 L1280 300"/><path d="M0 480 L1280 350"/><path d="M0 380 L1280 250"/></g>
+  <!-- speed lines -->
+  <g stroke-linecap="round" stroke="url(#bolt)" opacity="0.75">
+    <path d="M770 190 H900" stroke-width="7"/><path d="M740 240 H880" stroke-width="7" opacity="0.65"/><path d="M780 290 H895" stroke-width="7" opacity="0.45"/>
+  </g>
+  <!-- glass card with USB + bolt -->
+  <g>
+    <rect x="920" y="120" width="240" height="320" rx="34" fill="url(#glass)" stroke="#7DF9FF" stroke-opacity="0.45"/>
+    <rect x="995" y="82" width="90" height="58" rx="10" fill="none" stroke="#A5F3FC" stroke-width="6"/>
+    <rect x="1018" y="98" width="16" height="16" fill="#A5F3FC"/><rect x="1048" y="98" width="16" height="16" fill="#A5F3FC"/>
+    <path d="M1062 185 L985 300 H1032 L1012 392 L1102 268 H1052 Z" fill="url(#bolt)"/>
+  </g>
+  <text x="96" y="196" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="92" font-weight="800" fill="#F0FDFF" letter-spacing="1">Flash<tspan fill="#22D3EE">Boot</tspan></text>
+  <text x="100" y="258" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="34" fill="#BAE6FD">Qt 6 USB 启动盘制作工具</text>
+  <text x="100" y="308" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" fill="#94A3B8">快速创建可引导的 Windows / Linux 安装介质 · UEFI + BIOS</text>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" fill="#CFFAFE">
+    <rect x="100" y="352" width="150" height="46" rx="23" fill="url(#glass)" stroke="#22D3EE" stroke-opacity="0.5"/><text x="132" y="382">Qt 6 · C++</text>
+    <rect x="268" y="352" width="170" height="46" rx="23" fill="url(#glass)" stroke="#22D3EE" stroke-opacity="0.5"/><text x="298" y="382">GPT / MBR</text>
+    <rect x="456" y="352" width="190" height="46" rx="23" fill="url(#glass)" stroke="#22D3EE" stroke-opacity="0.5"/><text x="486" y="382">Windows 10/11</text>
+  </g>
+  <text x="100" y="478" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="19" fill="#64748B">⚠ 写盘将清除目标 U 盘数据，请先备份并确认设备</text>
+</svg>
